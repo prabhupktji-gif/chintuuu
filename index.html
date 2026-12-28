@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Chintu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #170d20;
+    color: white;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #ff85b8;
+    --light-pink: #ffd0e3;
+    --purple: #301633;
+    --gold: #ffd98e;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+    text-align: center;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink);
+}
+
+.small-heading {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--light-pink);
+    margin-bottom: 20px;
+}
+
+.main-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 8vw, 85px);
+    color: var(--pink);
+    text-shadow: 0 0 25px #ff5caa;
+}
+
+.description {
+    max-width: 650px;
+    line-height: 2;
+    font-size: 15px;
+    color: #f5dce9;
+    margin-top: 20px;
+}
+
+.btn {
+    border: none;
+    padding: 15px 35px;
+    border-radius: 40px;
+
+    background: linear-gradient(45deg, #ff5caa, #ffafd0);
+
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    margin-top: 30px;
+
+    box-shadow: 0 0 25px #ff5caa;
+
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px #ff85b8;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+
+    z-index: 5;
+    pointer-events: none;
+
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: .8;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   PAGE 1 - OPENING
+========================= */
+
+#opening {
+
+    background:
+    radial-gradient(circle at center, #552747, #26152f, #140d20);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.opening-card {
+
+    max-width: 600px;
+    width: 100%;
+
+    padding: 45px 25px;
+
+    background: rgba(255,255,255,.07);
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 0 50px rgba(255,100,170,.12);
+
+    animation: appear 1.5s ease;
+}
+
+.envelope {
+    font-size: 90px;
+    margin: 25px 0;
+
+    animation: envelopeMove 2s infinite;
+}
+
+.opening-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(40px, 8vw, 65px);
+    color: #ffb2d1;
+}
+
+.opening-text {
+    font-size: 14px;
+    line-height: 2;
+    color: #f6d9e7;
+    margin-top: 15px;
+}
+
+@keyframes envelopeMove {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   PAGE 2 - BIRTHDAY
+========================= */
+
+#birthday {
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+    radial-gradient(circle at center, #672849, #34182f, #170d20);
+
+}
+
+#fireworks {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+}
+
+.birthday-content {
+    position: relative;
+    z-index: 2;
+}
+
+.birthday-title {
+
+    font-size: clamp(35px, 7vw, 75px);
+
+    font-weight: 700;
+
+    color: white;
+
+    text-shadow:
+    0 0 15px #ff5caa,
+    0 0 35px #ff5caa;
+
+    animation: glow 2s infinite alternate;
+}
+
+.chintu-name {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(75px, 13vw, 130px);
+
+    color: #ffafd0;
+
+    text-shadow: 0 0 30px #ff5caa;
+
+    animation: namePop 2s infinite alternate;
+}
+
+.cake {
+    font-size: 95px;
+    margin: 25px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes glow {
+
+    from {
+        text-shadow: 0 0 10px #ff5caa;
+    }
+
+    to {
+        text-shadow: 0 0 45px #ff5caa;
+    }
+
+}
+
+@keyframes namePop {
+
+    to {
+        transform: scale(1.06);
+    }
+
+}
+
+@keyframes bounce {
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+
+/* =========================
+   PAGE 3 - LETTER
+========================= */
+
+#letter {
+
+    background:
+    linear-gradient(135deg, #20122b, #49203e, #251329);
+
+}
+
+.letter-card {
+
+    max-width: 750px;
+    width: 100%;
+
+    padding: 40px;
+
+    text-align: left;
+
+    background: rgba(255,255,255,.07);
+
+    border: 1px solid rgba(255,255,255,.16);
+
+    border-radius: 25px;
+
+    box-shadow: 0 0 35px rgba(255,100,170,.12);
+
+    line-height: 2;
+}
+
+.letter-card h2 {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 38px;
+
+    color: var(--pink);
+
+    margin-bottom: 20px;
+
+}
+
+.letter-card p {
+
+    color: #f5dce9;
+
+    font-size: 14px;
+
+    margin-bottom: 18px;
+
+}
+
+.letter-card .highlight {
+    color: #ffafd0;
+    font-weight: 600;
+}
+
+
+/* =========================
+   PAGE 4 - FRIENDSHIP
+========================= */
+
+#friendship {
+
+    background:
+    radial-gradient(circle, #542444, #25132d);
+
+}
+
+.memory-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    max-width: 850px;
+
+    width: 100%;
+
+    margin-top: 45px;
+
+}
+
+.memory-card {
+
+    padding: 30px 15px;
+
+    border-radius: 22px;
+
+    background: rgba(255,255,255,.08);
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    transition: .3s;
+
+}
+
+.memory-card:hover {
+
+    transform: translateY(-10px);
+
+    background: rgba(255,150,200,.15);
+
+}
+
+.memory-card .emoji {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.memory-card h3 {
+
+    color: #ffb3d3;
+    font-size: 16px;
+    margin-bottom: 12px;
+
+}
+
+.memory-card p {
+
+    color: #f4dbe7;
+    font-size: 12px;
+    line-height: 1.8;
+
+}
+
+
+/* =========================
+   PAGE 5 - MAKE A WISH
+========================= */
+
+#wish {
+
+    background:
+    linear-gradient(135deg, #26152f, #602747, #26152f);
+
+}
+
+.cake-large {
+
+    font-size: 130px;
+
+    margin: 25px;
+
+    cursor: pointer;
+
+    transition: .4s;
+
+    animation: cakeBounce 2s infinite;
+
+}
+
+.cake-large:hover {
+    transform: scale(1.1);
+}
+
+@keyframes cakeBounce {
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+.wish-message {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 45px;
+
+    color: #ffb5d4;
+
+    margin-top: 25px;
+
+}
+
+
+/* =========================
+   PAGE 6 - FINAL
+========================= */
+
+#final {
+
+    background:
+    radial-gradient(circle at center, #63304c, #24132e, #130b1b);
+
+    position: relative;
+
+}
+
+.final-card {
+
+    max-width: 700px;
+
+    padding: 45px 25px;
+
+    background: rgba(255,255,255,.07);
+
+    border-radius: 30px;
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    box-shadow: 0 0 40px rgba(255,100,170,.15);
+
+}
+
+.final-message {
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: clamp(38px, 7vw, 65px);
+
+    color: #ffb4d4;
+
+    margin: 25px 0;
+
+}
+
+footer {
+
+    padding: 25px;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    color: #e8afca;
+
+}
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+.confetti-container {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 10;
+
+    overflow: hidden;
+
+}
+
+.confetti {
+
+    position: absolute;
+
+    top: -30px;
+
+    animation: confettiFall linear forwards;
+
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform: translateY(110vh) rotate(720deg);
+
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:650px) {
+
+    section {
+        padding: 65px 18px;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .letter-card {
+        padding: 25px;
+    }
+
+    .letter-card p {
+        font-size: 13px;
+    }
+
+    .opening-card {
+        padding: 35px 20px;
+    }
+
+}
+
+
+
+/* =========================
+   READABILITY & ALIGNMENT FIXES
+   ========================= */
+
+/* Use the same clean, readable font throughout the website. */
+.script,
+.main-heading,
+.opening-title,
+.chintu-name,
+.letter-card h2,
+.wish-message,
+.final-message {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* Keep decorative headings clear and balanced. */
+.opening-title {
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.main-heading {
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.chintu-name {
+    font-size: clamp(42px, 8vw, 76px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.letter-card h2 {
+    font-size: clamp(20px, 3vw, 26px);
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.wish-message,
+.final-message {
+    font-size: clamp(23px, 4vw, 36px);
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+/* Center the main content containers and prevent left-shifted layouts. */
+.opening-card,
+.birthday-content,
+.letter-card,
+.memory-grid,
+.final-card {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.opening-card,
+.birthday-content,
+.final-card {
+    width: min(100%, 760px);
+}
+
+.letter-card {
+    width: min(100%, 750px);
+}
+
+.memory-grid {
+    width: min(100%, 850px);
+}
+
+.description {
+    width: min(100%, 650px);
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.small-heading,
+.main-heading,
+.birthday-title,
+.chintu-name {
+    width: 100%;
+    text-align: center;
+}
+
+.birthday-content {
+    text-align: center;
+}
+
+#opening,
+#birthday,
+#letter,
+#friendship,
+#wish,
+#final {
+    width: 100%;
+    align-items: center;
+}
+
+.letter-card {
+    text-align: left;
+}
+
+.letter-card p {
+    overflow-wrap: break-word;
+}
+
+.memory-card {
+    min-width: 0;
+    text-align: center;
+}
+
+.final-card {
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .opening-card,
+    .letter-card,
+    .final-card {
+        width: 100%;
+    }
+
+    .chintu-name {
+        letter-spacing: 1px;
+    }
+
+    .letter-card {
+        text-align: left;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- CONFETTI CONTAINER -->
+
+<div class="confetti-container" id="confetti"></div>
+
+
+<!-- ==================================
+     PAGE 1 : OPENING SURPRISE
+================================== -->
+
+<section id="opening">
+
+    <div class="opening-card">
+
+        <p class="small-heading">
+            ✨ A LITTLE SOMETHING FOR YOU ✨
+        </p>
+
+        <div class="envelope">
+            💌
+        </div>
+
+        <h1 class="opening-title">
+            Hey Chintuuu!
+        </h1>
+
+        <p class="opening-text">
+
+            So, I have been planning a little surprise
+            for someone who means a lot to me.
+
+            <br><br>
+
+            Someone who has been there through
+            my smiles, my struggles, my highs and lows.
+
+            <br><br>
+
+            And today, this little corner of the internet
+            belongs entirely to YOU. ❤️
+
+        </p>
+
+        <button class="btn" onclick="openSurprise()">
+
+            OPEN YOUR SURPRISE 💗
+
+        </button>
+
+        <p style="margin-top:25px;font-size:12px;color:#dcb6cc;">
+
+            P.S. Keep smiling while exploring this! 🥹
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================
+     PAGE 2 : GRAND BIRTHDAY CELEBRATION
+================================== -->
+
+<section id="birthday">
+
+    <canvas id="fireworks"></canvas>
+
+    <div class="birthday-content">
+
+        <p class="small-heading">
+            🎀 TODAY IS ALL ABOUT YOU 🎀
+        </p>
+
+        <h1 class="birthday-title">
+            HAPPY BIRTHDAY
+        </h1>
+
+        <h2 class="chintu-name">
+            CHINTU! ❤️
+        </h2>
+
+        <div class="cake">
+            🎂
+        </div>
+
+        <p class="description">
+
+            Another year of your beautiful existence!
+
+            <br>
+
+            May your smile never fade,
+            your dreams never stop growing,
+            and your happiness never have an ending.
+
+            <br>
+
+            You deserve the whole universe, Chintu! 🥹
+
+        </p>
+
+        <button class="btn" onclick="celebrate()">
+
+            🎉 LET'S CELEBRATE!
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================
+     PAGE 3 : LETTER FROM HEART
+================================== -->
+
+<section id="letter">
+
+    <p class="small-heading">
+        💌 SOMETHING I WANT YOU TO KNOW
+    </p>
+
+    <h1 class="main-heading">
+        A Letter For You
+    </h1>
+
+    <div class="letter-card">
+
+        <h2>Dear Chintu, ❤️</h2>
+
+        <p>
+            First of all, a very HAPPY BIRTHDAY to you!
+            🥹❤️
+        </p>
+
+        <p>
+            Honestly, I don't know where to begin because
+            there are so many things I want to tell you.
+        </p>
+
+        <p>
+            Life has its own beautiful way of introducing
+            people into our lives, and I'm genuinely grateful
+            that it introduced me to you.
+        </p>
+
+        <p>
+            You've been there through my
+            <span class="highlight">highs and lows</span>.
+            Through the days when everything felt right
+            and the days when nothing seemed to go my way.
+        </p>
+
+        <p>
+            You listened to me, supported me, encouraged me
+            and stood beside me when I needed someone.
+            Maybe you don't realise it, but your presence
+            has made so many difficult days feel lighter.
+        </p>
+
+        <p>
+            Thank you for being someone I can talk to,
+            laugh with, share random thoughts with,
+            and count on without thinking twice.
+        </p>
+
+        <p>
+            You're not just my best friend.
+            You're that sister I got without sharing
+            the same blood.
+        </p>
+
+        <p>
+            I may not express it every day, but I genuinely
+            appreciate you and everything you bring into
+            my life.
+        </p>
+
+        <p>
+            I wish you endless happiness, success,
+            good health, peace and all the beautiful
+            things your heart desires.
+        </p>
+
+        <p>
+            And whenever life gets difficult,
+            remember that you have someone who will
+            always cheer for you.
+        </p>
+
+        <p class="highlight">
+            Thank you for being YOU, Chintu.
+            I'm genuinely lucky to have you. ❤️
+        </p>
+
+        <h2 style="margin-top:25px;">
+            With lots of love,
+            <br>
+            Your Forever Annoying Best Friend! 🫂
+        </h2>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================
+     PAGE 4 : OUR BOND
+================================== -->
+
+<section id="friendship">
+
+    <p class="small-heading">
+        🌸 A LITTLE APPRECIATION POST
+    </p>
+
+    <h1 class="main-heading">
+        Why You're Special
+    </h1>
+
+    <p class="description">
+
+        Some people make life beautiful
+        just by being a part of it.
+
+        <br>
+
+        And you're one of those people.
+
+    </p>
+
+
+    <div class="memory-grid">
+
+
+        <div class="memory-card">
+
+            <div class="emoji">🫂</div>
+
+            <h3>My Support System</h3>
+
+            <p>
+                Thank you for standing beside me
+                during my difficult days.
+            </p>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <div class="emoji">😂</div>
+
+            <h3>My Happiness</h3>
+
+            <p>
+                From random conversations to silly jokes,
+                you make ordinary moments special.
+            </p>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <div class="emoji">❤️</div>
+
+            <h3>My Family</h3>
+
+            <p>
+                Not connected by blood,
+                but connected by a bond that matters.
+            </p>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <div class="emoji">🌷</div>
+
+            <h3>My Motivation</h3>
+
+            <p>
+                Thank you for believing in me
+                even when I doubt myself.
+            </p>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <div class="emoji">🤭</div>
+
+            <h3>My Permanent Headache</h3>
+
+            <p>
+                Someone I can annoy endlessly
+                and still never get tired of.
+            </p>
+
+        </div>
+
+
+        <div class="memory-card">
+
+            <div class="emoji">✨</div>
+
+            <h3>One Of A Kind</h3>
+
+            <p>
+                There is nobody quite like you.
+                Never forget how special you are.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================
+     PAGE 5 : MAKE A WISH
+================================== -->
+
+<section id="wish">
+
+    <p class="small-heading">
+        🎂 YOUR SPECIAL MOMENT
+    </p>
+
+    <h1 class="main-heading">
+        Make A Wish!
+    </h1>
+
+    <p class="description">
+
+        Close your eyes, Chintu.
+
+        <br>
+
+        Think of something your heart truly wishes for.
+
+        <br>
+
+        Because today, the universe is celebrating YOU!
+
+    </p>
+
+    <div class="cake-large" onclick="blowCandles()">
+
+        🎂
+
+    </div>
+
+    <h2 id="cake-text" style="color:#ffd0e3;font-size:17px;">
+
+        Tap the cake to blow out your candles! 🕯️
+
+    </h2>
+
+    <div id="wish-result" class="hidden">
+
+        <h2 class="wish-message">
+
+            Your wishes deserve to come true! ❤️
+
+        </h2>
+
+        <p class="description">
+
+            May this new chapter bring you
+            more reasons to smile than ever before.
+
+            <br>
+
+            Keep shining, birthday girl! ✨
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==================================
+     PAGE 6 : FINAL SURPRISE
+================================== -->
+
+<section id="final">
+
+    <div class="final-card">
+
+        <p class="small-heading">
+            💗 BEFORE YOU LEAVE...
+        </p>
+
+        <h1 class="main-heading">
+            One Last Thing
+        </h1>
+
+        <div style="font-size:65px;margin:25px;">
+            🫂
+        </div>
+
+        <h2 class="final-message">
+
+            Best Friends By Chance,
+            <br>
+            Siblings By Heart.
+        </h2>
+
+        <p class="description">
+
+            Different families, different beginnings,
+            but somehow life made us part of each other's story.
+
+            <br><br>
+
+            I don't know what the future holds,
+            but I genuinely hope that no matter how much
+            life changes, we never lose this bond.
+
+            <br><br>
+
+            Always stay the amazing person you are.
+
+            <br>
+
+            Never stop smiling. Never stop dreaming.
+
+            <br><br>
+
+            And never forget that you're loved
+            and appreciated more than you know.
+
+        </p>
+
+        <h1 class="final-message">
+            Happy Birthday, Chintuuu! ❤️
+        </h1>
+
+        <p style="color:#ffd0e3;margin-top:20px;">
+
+            Your annoying best friend,
+            today, tomorrow and always. 🥹
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    Made with ❤️ just for Chintu.
+
+    <br>
+
+    A little website carrying a lot of feelings.
+
+</footer>
+
+
+
+<script>
+
+/* ==================================
+   OPENING SURPRISE
+================================== */
+
+function openSurprise() {
+
+    document.getElementById("birthday").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    setTimeout(() => {
+
+        celebrate();
+
+    }, 900);
+
+}
+
+
+/* ==================================
+   FLOATING HEARTS
+================================== */
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const emojis = ["❤️", "💕", "💗", "🌸", "✨", "🦋"];
+
+    heart.innerHTML =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+
+}
+
+setInterval(createHeart, 600);
+
+
+/* ==================================
+   FIREWORKS
+================================== */
+
+const canvas = document.getElementById("fireworks");
+
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resizeCanvas() {
+
+    const rect = canvas.getBoundingClientRect();
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    canvas.width = rect.width * dpr;
+
+    canvas.height = rect.height * dpr;
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+}
+
+resizeCanvas();
+
+window.addEventListener("resize", resizeCanvas);
+
+
+function createFirework(x, y) {
+
+    const colors = [
+        "#ff69b4",
+        "#ffd700",
+        "#00ffff",
+        "#ffffff",
+        "#ff6347",
+        "#da70d6",
+        "#ffb6c1"
+    ];
+
+    for (let i = 0; i < 75; i++) {
+
+        const angle = Math.random() * Math.PI * 2;
+
+        const speed = Math.random() * 5 + 1;
+
+        particles.push({
+
+            x: x,
+            y: y,
+
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+
+            alpha: 1,
+
+            color: colors[
+                Math.floor(Math.random() * colors.length)
+            ]
+
+        });
+
+    }
+
+}
+
+
+function animateFireworks() {
+
+    const rect = canvas.getBoundingClientRect();
+
+    ctx.clearRect(0, 0, rect.width, rect.height);
+
+    particles.forEach((p, index) => {
+
+        p.x += p.vx;
+
+        p.y += p.vy;
+
+        p.vy += 0.035;
+
+        p.alpha -= 0.012;
+
+        ctx.globalAlpha = Math.max(0, p.alpha);
+
+        ctx.fillStyle = p.color;
+
+        ctx.beginPath();
+
+        ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+
+        ctx.fill();
+
+        if (p.alpha <= 0) {
+
+            particles.splice(index, 1);
+
+        }
+
+    });
+
+    ctx.globalAlpha = 1;
+
+    requestAnimationFrame(animateFireworks);
+
+}
+
+animateFireworks();
+
+
+/* ==================================
+   CELEBRATION
+================================== */
+
+let celebrationStarted = false;
+
+function celebrate() {
+
+    createConfetti();
+
+    for (let i = 0; i < 18; i++) {
+
+        setTimeout(() => {
+
+            const rect = canvas.getBoundingClientRect();
+
+            createFirework(
+
+                Math.random() * rect.width,
+
+                Math.random() * rect.height * 0.65
+
+            );
+
+        }, i * 250);
+
+    }
+
+}
+
+
+/* ==================================
+   CONFETTI
+================================== */
+
+function createConfetti() {
+
+    const container = document.getElementById("confetti");
+
+    const emojis = [
+        "🎊", "✨", "💗", "🎉",
+        "🌸", "💕", "🎀", "💖"
+    ];
+
+    for (let i = 0; i < 130; i++) {
+
+        const piece = document.createElement("div");
+
+        piece.className = "confetti";
+
+        piece.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        piece.style.left = Math.random() * 100 + "%";
+
+        piece.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+        piece.style.fontSize =
+            (15 + Math.random() * 15) + "px";
+
+        container.appendChild(piece);
+
+        setTimeout(() => piece.remove(), 7500);
+
+    }
+
+}
+
+
+/* ==================================
+   BIRTHDAY CAKE
+================================== */
+
+let candlesBlown = false;
+
+function blowCandles() {
+
+    if (candlesBlown) return;
+
+    candlesBlown = true;
+
+    const cake = document.querySelector(".cake-large");
+
+    cake.innerHTML = "🍰";
+
+    document.getElementById("cake-text").innerHTML =
+        "YAYYYY! You did it, Chintu! 🥹❤️";
+
+    document.getElementById("wish-result")
+        .classList.remove("hidden");
+
+    createConfetti();
+
+    for (let i = 0; i < 8; i++) {
+
+        setTimeout(() => {
+
+            const rect = canvas.getBoundingClientRect();
+
+            createFirework(
+                Math.random() * window.innerWidth,
+                Math.random() * window.innerHeight * 0.6
+            );
+
+        }, i * 250);
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
